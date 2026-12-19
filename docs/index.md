@@ -1,6 +1,6 @@
 ---
 title: Galynte
-description: TapOut, PuttTap, and Shush from Galynte.
+description: TapOut, PuttTap, Shush, and NAS-Sync from Galynte.
 hide:
   - navigation
   - toc
@@ -29,6 +29,13 @@ hide:
       <a class="gx-product" href="https://github.com/Galynte/Shush" target="_blank" rel="noopener noreferrer">
         <img class="gx-product__mark" src="assets/products/shush.svg" alt="" width="108" height="108">
         <span class="gx-product__name">Shush</span>
+        <span class="gx-product__line">Source on GitHub</span>
+      </a>
+    </li>
+    <li>
+      <a class="gx-product" href="https://github.com/Galynte/NAS-sync" target="_blank" rel="noopener noreferrer">
+        <img class="gx-product__mark" src="assets/products/nas-sync.svg" alt="" width="108" height="108">
+        <span class="gx-product__name">NAS-Sync</span>
         <span class="gx-product__line">Source on GitHub</span>
       </a>
     </li>

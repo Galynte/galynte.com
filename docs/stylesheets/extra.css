@@ -82,7 +82,7 @@
 
 .md-typeset ul.gx-products:not([hidden]) {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1rem;
   margin: 0;
   padding: 0;
@@ -183,6 +183,12 @@
 
 .md-footer-meta {
   background-color: var(--gx-navy);
+}
+
+@media screen and (max-width: 980px) {
+  .md-typeset ul.gx-products:not([hidden]) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media screen and (max-width: 800px) {
