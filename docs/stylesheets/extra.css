@@ -93,7 +93,7 @@
   list-style: none;
 }
 
-.md-typeset .gx-products > li {
+.md-typeset ul.gx-products > li {
   flex: 0 0 calc((100% - (var(--gx-cols) - 1) * var(--gx-gap)) / var(--gx-cols) - 1px);
   min-width: 0;
   margin: 0;
